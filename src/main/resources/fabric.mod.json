@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "anubis-lite",
+  "version": "${version}",
+  "name": "Anubis Lite",
+  "description": "Fabric utility client for 1.21.11 - combat, donut tools, Litematica printer",
+  "authors": ["AnubisLite"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.anubislite.client.AnubisLite"
+    ]
+  },
+  "mixins": [
+    "anubislite.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "litematica": "*",
+    "malilib": "*"
+  }
+}
